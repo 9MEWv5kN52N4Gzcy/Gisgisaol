@@ -1,2 +1,2 @@
 # Gisgisaol
-Skibidi web
+Skibidi website
